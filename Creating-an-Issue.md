@@ -10,6 +10,7 @@ To make an issue for work that needs to be done, follow the next steps.
 
 ## Helpful Tips
 
+- Use the [Co-pilot agent in teams](https://m365.cloud.microsoft/chat/?titleId=T_9e0898fe-470e-857a-7c01-888b99803b37&source=embedded-builder) to help you generate issue text and suggest tags.
 - Templates show content that is most related for that type of issue. All details of the issue can be changed after the issue is created as needed.
 - Descriptions and comments use [Markdown syntax](https://www.markdownguide.org/basic-syntax/) for formatting.
 - Select the ellipses [...] at the top right of the description to edit.
