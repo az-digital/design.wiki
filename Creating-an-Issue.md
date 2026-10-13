@@ -14,4 +14,4 @@ To make an issue for work that needs to be done, follow the next steps.
 - Templates show content that is most related for that type of issue. All details of the issue can be changed after the issue is created as needed.
 - Descriptions and comments use [Markdown syntax](https://www.markdownguide.org/basic-syntax/) for formatting.
 - Select the ellipses [...] at the top right of the description to edit.
-- Use the "Preview" tab at the top of the text area to preview your issue summary in rendered markup.
+- Use the "Preview" tab at the top of the text area to preview your issue description in rendered markup before you publish.
